@@ -21,6 +21,7 @@
     "check:docs": "node scripts/domains-table.mjs --check",
     "check:wordpress": "node scripts/check-wordpress.mjs",
     "check:action": "node scripts/check-action.mjs",
+    "check:links": "node scripts/check-links.mjs",
     "shoot": "tsx src/cli.ts"
   },
   "license": "BSD-3-Clause",
