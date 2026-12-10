@@ -119,8 +119,16 @@ this list. Checked 2026-11-16.
    `Version` header and its `readme.txt` Stable tag, and the
    `RELEASE_IMAGE:` line in `action.yml`, which runs the release's container
    image. `make check` fails until all of them match.
-2. Commit (`chore: release 0.2.0`), tag the commit (e.g., `0.2.0`, with no
-   `v`) and push `main` and the tag together.
+2. Pull `main` (`git pull --rebase`): the Update Preview Images workflow
+   commits new preview images a few minutes after a push that changes the
+   docs. Commit (`chore: release 0.2.0`), tag the commit (e.g., `0.2.0`,
+   with no `v`) and push `main` and the tag together, atomically, so a
+   rejected `main` doesn't publish the tag alone:
+
+   ```bash
+   git push --atomic origin main 0.2.0
+   ```
+
 3. Create the tag's GitHub release with its notes. The Publish Image workflow
    publishes the image and attaches `fencepost-wordpress.zip` to the release
    once it exists.
