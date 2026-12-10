@@ -9,7 +9,7 @@ a mockup or the CMU Web Gallery.
 
 Site: https://fencepost.andrew.cmu.edu/
 
-[![FencePost's home page: Put Your Best Page Forward, beside a phone with a chat about to share a link.](docs/images/preview.jpg)](https://fencepost.andrew.cmu.edu/)
+[![FencePost's home page: Good Previews Make Good Neighbors, beside a phone with a chat about to share a link.](docs/images/preview.jpg)](https://fencepost.andrew.cmu.edu/)
 
 ## Use It
 
